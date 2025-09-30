@@ -76,9 +76,7 @@ We may update this privacy policy from time to time. Updates will be posted with
 
 If you have questions about this privacy policy or how PhotoSearch handles your data, please contact us at:
 
-**Email**: [your-email@example.com]  
-**GitHub**: [your-github-repo-url] (if applicable)
-
+**Email**: [usmanmemon791@gmail.com]  
 ---
 
 ## Summary
@@ -92,3 +90,4 @@ If you have questions about this privacy policy or how PhotoSearch handles your 
 - ✓ READ_PHONE_STATE is only used for GPU optimization, not personal data access
 
 Your photos are yours. We believe in local-first, privacy-respecting software.
+
